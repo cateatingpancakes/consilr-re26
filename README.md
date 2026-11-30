@@ -1,4 +1,4 @@
-This repository contains our work for the Blackbox reproducibility challenge. We reproduce the findings of a study by [Bolukbasi et al. (2021)](https://arxiv.org/abs/2104.07143) in which the authors find that the neurons of [a BERT model](https://huggingface.co/google-bert/bert-base-uncased) appear to have "learned" certain patterns, but that this appearance is illusory and vanishes upon a closer analysis.
+This repository contains our work for ConsILR 2026. We reproduce the findings of a study by [Bolukbasi et al. (2021)](https://arxiv.org/abs/2104.07143) in which the authors find that the neurons of [a BERT model](https://huggingface.co/google-bert/bert-base-uncased) appear to have "learned" certain patterns, but that this appearance is illusory and vanishes upon a closer analysis.
 
 ## Repository structure
 
@@ -36,4 +36,4 @@ Quick refresher on how to set up the Python environment needed to run the script
 
 ## Read our paper
 
-We have also included [the paper](blackbox_nlp.pdf) here for convenience, exactly as we submitted on [OpenReview](https://openreview.net/). Authors remain anonymized.
+We have also included [the paper](CONSILR_2026_PAPER_TITLE.pdf) here for convenience.
